@@ -3,7 +3,7 @@
 A continuación un bosquejo (incompleto) lo que vamos a ir viendo.
 
 ### Aprender lo básico de la programación utilizando C#
-1. GIT
+1. [Configurando el GIT](https://github.com/danielamigos/csharpcasadeoracion/wiki/01---Configurando-GIT) 
     * Crear una cuenta en github
     * Clonear el repositorio que vamos a estar usando
     * Crear un branch para cada quien pueda trabajar.
