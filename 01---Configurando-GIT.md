@@ -10,7 +10,6 @@ Lo primero que tienes que hacer es crear tu propia cuenta de Github. Es facil y 
 La razón por lo cual necesitas una cuenta es para que puedas "colaborar" en un repositorio GIT. En este caso yo ya cree un repositorio git: https://github.com/danielamigos/csharpcasadeoracion
 
 En este repositorio vemos El nombre del repositorio, una descripción y los archivos que tiene el repositorio, entre otras cosas:
-
-
+![](csharpcasadeoracion/wikifiles/2017-03-08 17_12_10-danielamigos_csharpcasadeoracion_ Repositorio con los archivos de nuestro curso .png)
 
 
