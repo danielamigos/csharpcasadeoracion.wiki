@@ -12,12 +12,17 @@ La razón por lo cual necesitas una cuenta es para que puedas "colaborar" en un 
 En este repositorio vemos El nombre del repositorio, una descripción y los archivos que tiene el repositorio, entre otras cosas:
 [![](http://danielvalenzuela.com.mx/cdocs/2017-03-08%2017_12_10-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.png)](http://danielvalenzuela.com.mx/cdocs/2017-03-08%2017_12_10-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.png)
 
-Ya que hayas creado tu cuenta, voy a necesitar que me lo mande, y así podré agregarlos como colaboradores en el repositorio.
+Ya que hayas creado tu cuenta, voy a necesitar que me lo manden, y así podré agregarlos como colaboradores en el repositorio.
 
 ### Visual Studio 
 Para poder editar y correr los archivos de C#, vas a necesitar el Visual Studio, que es la herramienta que vamos a usar para desarrollar nuestras aplicaciones C#. Recomiendo que bajes la Visual Studio 2017 Community Edition. Es la última versión que acaba de salir y es gratuita (de hecho lo estoy descargando también por primera vez!) https://www.visualstudio.com/downloads/
 
 [![](http://danielvalenzuela.com.mx/cdocs/2017-03-08%2017_31_57-Downloads%20_%20Visual%20Studio%20Official%20Site.png)](http://danielvalenzuela.com.mx/cdocs/2017-03-08%2017_31_57-Downloads%20_%20Visual%20Studio%20Official%20Site.png)
+
+### Clonear Repositorio en Visual Studio
+El repositorio que está en Github se conoce como un repositorio remoto, porque está en la nube. Para poder trabajar en ese repositorio, necesitamos crear una copia local de repositorio y así trabajar en el repositorios localmente y luego sincronizarlo con el repositorio remoto. Entonces el proceso de crear una copia local del repositorio se llama clonear. Así que hay que abrir el Visual Studio e ir al apartado de "Team Explorer".
+
+[![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_23_13-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_23_13-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)
 
 
 
