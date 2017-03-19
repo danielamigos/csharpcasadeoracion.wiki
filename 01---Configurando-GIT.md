@@ -24,7 +24,13 @@ El repositorio que está en Github se conoce como un repositorio remoto, porque 
 
 [![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_23_13-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_23_13-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)
 
+Team Explorer es la pestaña donde vemos los repositorios. En este caso queremos clonear un repositorio de Github así que le picamos al vínculo de "Clonear"
 
+[![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_27_06-P%C3%A1gina%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_27_06-P%C3%A1gina%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)
+
+Para clonear un repositorio, nos piden 2 datos: el primero es la dirección del repositorio que vamos a clonear y el otro es el directorio donde se va crear y guardar el repositorio local. La dirección del repositorio lo podemos encontrar en la pagina de github:
+
+[![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_34_37-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_34_37-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.jpg)
 
 
 
