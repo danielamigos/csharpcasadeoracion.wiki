@@ -32,5 +32,9 @@ Para clonear un repositorio, nos piden 2 datos: el primero es la dirección del 
 
 [![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_34_37-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_34_37-danielamigos_csharpcasadeoracion_%20Repositorio%20con%20los%20archivos%20de%20nuestro%20curso%20.jpg)
 
+Pegamos la dirección o URL del repositorio en el primer campo:
+
+[![](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_36_10-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)](http://danielvalenzuela.com.mx/cdocs/2017-03-18%2014_36_10-Página%20de%20inicio%20-%20Microsoft%20Visual%20Studio.jpg)
+
 
 
